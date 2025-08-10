@@ -1,0 +1,14 @@
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\bin\Debug\net9.0\assignment05 oop.exe
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\bin\Debug\net9.0\assignment05 oop.deps.json
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\bin\Debug\net9.0\assignment05 oop.runtimeconfig.json
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\bin\Debug\net9.0\assignment05 oop.dll
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\bin\Debug\net9.0\assignment05 oop.pdb
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.AssemblyInfoInputs.cache
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.AssemblyInfo.cs
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.csproj.CoreCompileInputs.cache
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.dll
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\refint\assignment05 oop.dll
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.pdb
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\assignment05 oop.genruntimeconfig.cache
+C:\Users\fc\Desktop\assingment05 oop\assignment05 oop\assignment05 oop\obj\Debug\net9.0\ref\assignment05 oop.dll
